@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn1">Dark</button>
+    <button id="btn2">light</button>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod earum deserunt tempore culpa modi, enim est esse cumque animi, eius maiores, reiciendis eveniet voluptatibus odit quam quae. Fugiat neque eligendi voluptas, nesciunt magni enim perferendis est illo voluptatibus? Facilis minus neque officiis tenetur officia amet?</p>
+</body>
+<script>
+let btn1elemt=document.querySelector("#btn1")
+let btn2elemt=document.querySelector("#btn2")
+btn1elemt.addEventListener("click",()=>{
+    document.body.style.background="black"
+    document.body.style.color="white"
+})
+btn2elemt.addEventListener("click",()=>{
+    document.body.style.background="white"
+    document.body.style.color="black"
+})
+</script>
+</html>
